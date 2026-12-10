@@ -120,6 +120,18 @@
    "size": 421599
   },
   {
+   "id": "smooth-atlas",
+   "kind": "theme",
+   "title": "Smooth Atlas",
+   "version": "1.0",
+   "author": "Frontline",
+   "tagline": "A clean map with no pixels: smooth coasts, borders and fronts",
+   "description": "The game's own colours and panels with a smooth, non-pixelated map: coasts and borders run in curves instead of steps, rivers are drawn as real winding lines, and the shading inside countries, the red fighting zones, the glow of newly captured land and the stripes of occupied land all blend smoothly. Soft hill shading, a light paper grain and gentle terrain textures.",
+   "minGame": "3.6.10",
+   "file": "mods/smooth-atlas.frontline",
+   "size": 842
+  },
+  {
    "id": "supreme-command",
    "kind": "theme",
    "title": "Supreme Command",
@@ -133,8 +145,8 @@
   }
  ],
  "game": {
-  "version": "3.6.9",
-  "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.9.apk",
-  "notes": "Rome is Italy's capital again (and other capitals fixed); map names no longer overlap. A much stronger army breaks through trenches. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
+  "version": "3.6.10",
+  "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.10.apk",
+  "notes": "New \"Smooth Atlas\" theme in Mods: a map with no pixels (curved coasts and borders, real rivers). Smooth themes look better, and the camera can go a bit further up and down. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
  }
 }

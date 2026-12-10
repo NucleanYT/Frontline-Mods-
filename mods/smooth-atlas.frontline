@@ -1,0 +1,25 @@
+{
+ "frontline": "mod",
+ "format": 1,
+ "id": "smooth-atlas",
+ "kind": "theme",
+ "title": "Smooth Atlas",
+ "version": "1.0",
+ "author": "Frontline",
+ "minGame": "3.6.10",
+ "tagline": "A clean map with no pixels: smooth coasts, borders and fronts",
+ "description": "The game's own colours and panels with a smooth, non-pixelated map: coasts and borders run in curves instead of steps, rivers are drawn as real winding lines, and the shading inside countries, the red fighting zones, the glow of newly captured land and the stripes of occupied land all blend smoothly. Soft hill shading, a light paper grain and gentle terrain textures.",
+ "theme": {
+  "map": {
+   "smooth": 1,
+   "relief": 1.1,
+   "grain": 0.6,
+   "edgeShadow": 0.9,
+   "borderWidth": 1.3,
+   "borderDark": 0.6,
+   "shallows": 1.1,
+   "terrain": 0.5,
+   "mottle": 0.35
+  }
+ }
+}
