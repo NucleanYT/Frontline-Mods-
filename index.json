@@ -122,14 +122,14 @@
   {
    "id": "smooth-atlas",
    "kind": "theme",
-   "title": "Smooth Atlas",
-   "version": "1.0",
+   "title": "Atlas",
+   "version": "2.0",
    "author": "Frontline",
-   "tagline": "A clean map with no pixels: smooth coasts, borders and fronts",
-   "description": "The game's own colours and panels with a smooth, non-pixelated map: coasts and borders run in curves instead of steps, rivers are drawn as real winding lines, and the shading inside countries, the red fighting zones, the glow of newly captured land and the stripes of occupied land all blend smoothly. Soft hill shading, a light paper grain and gentle terrain textures.",
-   "minGame": "3.6.10",
+   "tagline": "Like a school atlas: the real coastlines, islands and borders",
+   "description": "A clean political map like the ones in a school atlas. Coasts, fjords, islands and borders have their real shapes and stay sharp however far you zoom in, instead of being made of squares. Bright pastel countries with thin dark borders, a pale blue sea with blue coastlines, blue rivers and dark names. Fronts and occupied land curve smoothly through the countries.",
+   "minGame": "3.6.11",
    "file": "mods/smooth-atlas.frontline",
-   "size": 842
+   "size": 1399
   },
   {
    "id": "supreme-command",
