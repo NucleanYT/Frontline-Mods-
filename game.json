@@ -1,5 +1,5 @@
 {
- "version": "3.6.10",
- "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.10.apk",
- "notes": "New \"Smooth Atlas\" theme in Mods: a map with no pixels (curved coasts and borders, real rivers). Smooth themes look better, and the camera can go a bit further up and down. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
+ "version": "3.6.11",
+ "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.11.apk",
+ "notes": "A real atlas look: the new \"Atlas\" theme (Mods) draws the real coastlines, islands and borders, sharp at any zoom. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
 }
