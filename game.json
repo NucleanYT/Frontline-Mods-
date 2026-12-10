@@ -1,5 +1,5 @@
 {
- "version": "3.6.7",
- "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.7.apk",
- "notes": "New signing key: uninstall the old Frontline first (its saves on this phone are lost), then install this one. Liberated land goes back to its country; peace leaves no encircled pockets."
+ "version": "3.6.8",
+ "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.8.apk",
+ "notes": "A much stronger army now breaks through trenches instead of grinding for years; evenly matched wars can still bog down. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
 }
