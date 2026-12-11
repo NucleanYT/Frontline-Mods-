@@ -145,8 +145,8 @@
   }
  ],
  "game": {
-  "version": "3.6.15",
-  "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.15.apk",
-  "notes": "War-room view: soldiers on every front and big offensive arrows while you plan a war (Attack / Ctrl+Shift / Declare war…). (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
+  "version": "3.6.16",
+  "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.16.apk",
+  "notes": "Real historic flags (Austria-Hungary, the Soviet Union, the Kalmar Union and ~60 more) downloaded from Wikimedia Commons instead of home-made ones. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
  }
 }
