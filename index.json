@@ -145,8 +145,8 @@
   }
  ],
  "game": {
-  "version": "3.6.17",
-  "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.17.apk",
-  "notes": "Sharp flags on the map when you zoom in (no more blurry flags). (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
+  "version": "3.6.18",
+  "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.18.apk",
+  "notes": "Countries with big conquests (France with a huge African empire) now show their name on their homeland too. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
  }
 }
