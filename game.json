@@ -1,5 +1,5 @@
 {
- "version": "3.6.30",
- "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.30.apk",
- "notes": "Smoother on phones: the map is drawn at up to 2× the screen's points (Settings → Map → Sharpness), and the fronts' glow redraws less often. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
+ "version": "3.6.31",
+ "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.31.apk",
+ "notes": "No more half-finished wars: a country that has lost most of its land is taken whole instead of making peace. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
 }
