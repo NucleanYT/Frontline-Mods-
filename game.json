@@ -1,5 +1,5 @@
 {
- "version": "3.6.31",
- "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.31.apk",
- "notes": "No more half-finished wars: a country that has lost most of its land is taken whole instead of making peace. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
+ "version": "3.6.32",
+ "apk": "https://github.com/NucleanYT/Frontline-Mods-/raw/main/android/Frontline-3.6.32.apk",
+ "notes": "Straighter borders after a war (no more spikes and teeth), and Settings → Map → Smooth borders for finer borders in every theme. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
 }
