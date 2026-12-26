@@ -145,8 +145,8 @@
   }
  ],
  "game": {
-  "version": "3.6.38",
-  "apk": "android/Frontline-3.6.38.apk",
-  "notes": "Revolutions change the country: pick communist, democratic, military coup or royalist. If they win, the country gets their flag, a new name and new strengths for its economy and army. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
+  "version": "3.6.39",
+  "apk": "android/Frontline-3.6.39.apk",
+  "notes": "Atlas theme: land painted with the brush gets borders that wander like real ones instead of smooth rounded squares; fronts and fighting zones follow the same lines. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
  }
 }
