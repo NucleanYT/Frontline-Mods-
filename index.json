@@ -145,8 +145,8 @@
   }
  ],
  "game": {
-  "version": "3.6.40",
-  "apk": "android/Frontline-3.6.40.apk",
-  "notes": "Revolution flags keep the country's own flag and colours (a communist France flies the tricolour with a hammer and sickle) instead of one red flag for everyone. (Coming from 3.6.5 or older? Uninstall the old Frontline first, once.)"
+  "version": "3.6.41",
+  "apk": "android/Frontline-3.6.41.apk",
+  "notes": "IMPORTANT: this version is signed with a new key, so the update won't install over 3.6.40 or older. Uninstall Frontline first, then install this one (saves kept in the app are lost). New: \"To the death\" is now a switch you can turn on for any war goal."
  }
 }
