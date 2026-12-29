@@ -1,5 +1,5 @@
 {
- "version": "3.6.41",
- "apk": "android/Frontline-3.6.41.apk",
- "notes": "IMPORTANT: this version is signed with a new key, so the update won't install over 3.6.40 or older. Uninstall Frontline first, then install this one (saves kept in the app are lost). New: \"To the death\" is now a switch you can turn on for any war goal."
+ "version": "3.6.42",
+ "apk": "android/Frontline-3.6.42.apk",
+ "notes": "Revolutions can win now: the people take sides, soldiers defect and support shows in the Nation tab. Each kind of revolution has 6-7 flag designs (tap the arrow under a flag for another). (On 3.6.40 or older? This version has a new signing key: uninstall Frontline first, once.)"
 }
