@@ -1,5 +1,5 @@
 {
- "version": "3.6.42",
- "apk": "android/Frontline-3.6.42.apk",
- "notes": "Revolutions can win now: the people take sides, soldiers defect and support shows in the Nation tab. Each kind of revolution has 6-7 flag designs (tap the arrow under a flag for another). (On 3.6.40 or older? This version has a new signing key: uninstall Frontline first, once.)"
+ "version": "3.6.43",
+ "apk": "android/Frontline-3.6.43.apk",
+ "notes": "Flag designer: turn and mirror emblems (twist two fingers), undo/redo, copy emblems, layer order, five new emblems and a tidier layout. Bug fixes. (On 3.6.40 or older? Since 3.6.41 Frontline has a new signing key: uninstall it first, once.)"
 }
