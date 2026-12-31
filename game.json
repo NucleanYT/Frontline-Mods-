@@ -1,5 +1,5 @@
 {
- "version": "3.6.44",
- "apk": "android/Frontline-3.6.44.apk",
- "notes": "Flag designer: a new Square emblem (turn it 45 degrees for a diamond). (On 3.6.40 or older? Since 3.6.41 Frontline has a new signing key: uninstall it first, once.)"
+ "version": "3.6.45",
+ "apk": "android/Frontline-3.6.45.apk",
+ "notes": "Puppets: win a war with the new Puppet goal or make one from a country's panel - it keeps its land but fights in its overlord's wars and pays tribute. New emblems: the Greek coat of arms, the Bulgarian lion and the Russian imperial eagle, downloaded from Wikimedia Commons. (On 3.6.40 or older? Since 3.6.41 Frontline has a new signing key: uninstall it first, once.)"
 }
