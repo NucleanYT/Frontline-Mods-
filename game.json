@@ -1,5 +1,5 @@
 {
- "version": "3.6.47",
- "apk": "android/Frontline-3.6.47.apk",
- "notes": "The Serbian arms emblem is now the Kingdom of Serbia's 1882-1918 arms (as in 1914). (On 3.6.40 or older? Since 3.6.41 Frontline has a new signing key: uninstall it first, once.)"
+ "version": "3.6.48",
+ "apk": "android/Frontline-3.6.48.apk",
+ "notes": "New game -> Real World: today's map with today's news counted (the war in Ukraine, Serbia's factory blast, US sanctions on Turkey, Greece's F-35s, Iran, NATO and the CSTO). (On 3.6.40 or older? Since 3.6.41 Frontline has a new signing key: uninstall it first, once.)"
 }
